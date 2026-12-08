@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+    <name>com_dcaichat</name>
+    <author>Paweł Nosko</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 Design Cart / Paweł Nosko</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>info@designcart.pl</authorEmail>
+    <authorUrl>https://www.designcart.pl</authorUrl>
+    <version>1.5.9</version>
+    <description>COM_DCAICHAT_XML_DESCRIPTION</description>
+    <namespace path="src">DesignCart\Component\Dcaichat</namespace>
+
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+        </sql>
+    </uninstall>
+    <update>
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+        </schemas>
+    </update>
+
+    <files folder="site">
+        <folder>services</folder>
+        <folder>src</folder>
+    </files>
+
+    <languages folder="site/language">
+        <language tag="en-GB">en-GB/com_dcaichat.ini</language>
+        <language tag="pl-PL">pl-PL/com_dcaichat.ini</language>
+    </languages>
+
+    <media destination="com_dcaichat" folder="media">
+        <folder>css</folder>
+        <folder>js</folder>
+        <folder>admin</folder>
+    </media>
+
+    <administration>
+        <menu link="option=com_dcaichat" img="class:comments">COM_DCAICHAT</menu>
+        <submenu>
+            <menu link="option=com_dcaichat&amp;view=dashboard">COM_DCAICHAT_DASHBOARD</menu>
+            <menu link="option=com_dcaichat&amp;view=articles">COM_DCAICHAT_ARTICLES</menu>
+            <menu link="option=com_dcaichat&amp;view=settings">COM_DCAICHAT_SETTINGS</menu>
+        </submenu>
+        <files folder="admin">
+            <filename>access.xml</filename>
+            <filename>config.xml</filename>
+            <folder>language</folder>
+            <folder>services</folder>
+            <folder>sql</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+        <languages folder="admin/language">
+            <language tag="en-GB">en-GB/com_dcaichat.ini</language>
+            <language tag="en-GB">en-GB/com_dcaichat.sys.ini</language>
+            <language tag="pl-PL">pl-PL/com_dcaichat.ini</language>
+            <language tag="pl-PL">pl-PL/com_dcaichat.sys.ini</language>
+        </languages>
+    </administration>
+    <updateservers>
+        <server type="extension" name="UPDATE_SERVER">https://www.designcart.pl/download/updates/update_com_dcaichat.xml</server>
+    </updateservers>
+</extension>

@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <fields name="params">
+        <fieldset name="general" label="COM_DCAICHAT_SETTINGS_TAB_GENERAL">
+            <field
+                name="enabled"
+                type="radio"
+                default="1"
+                label="COM_DCAICHAT_FIELD_ENABLED"
+                description="COM_DCAICHAT_FIELD_ENABLED_DESC"
+                layout="joomla.form.field.radio.switcher"
+            >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field
+                name="auto_vectorize"
+                type="radio"
+                default="0"
+                label="COM_DCAICHAT_FIELD_AUTO_VECTORIZE"
+                description="COM_DCAICHAT_FIELD_AUTO_VECTORIZE_DESC"
+                layout="joomla.form.field.radio.switcher"
+            >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field
+                name="show_sources"
+                type="radio"
+                default="1"
+                label="COM_DCAICHAT_FIELD_SHOW_SOURCES"
+                description="COM_DCAICHAT_FIELD_SHOW_SOURCES_DESC"
+                layout="joomla.form.field.radio.switcher"
+            >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field
+                name="save_chats"
+                type="radio"
+                default="1"
+                label="COM_DCAICHAT_FIELD_SAVE_CHATS"
+                description="COM_DCAICHAT_FIELD_SAVE_CHATS_DESC"
+                layout="joomla.form.field.radio.switcher"
+            >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field
+                name="history_turns"
+                type="number"
+                default="6"
+                min="0"
+                max="20"
+                step="1"
+                label="COM_DCAICHAT_FIELD_HISTORY_TURNS"
+                description="COM_DCAICHAT_FIELD_HISTORY_TURNS_DESC"
+            />
+            <field
+                name="system_prompt"
+                type="textarea"
+                rows="7"
+                default=""
+                label="COM_DCAICHAT_FIELD_SYSTEM_PROMPT"
+                description="COM_DCAICHAT_FIELD_SYSTEM_PROMPT_DESC"
+            />
+            <field
+                name="unknown_text"
+                type="textarea"
+                rows="3"
+                default=""
+                label="COM_DCAICHAT_FIELD_UNKNOWN_TEXT"
+                description="COM_DCAICHAT_FIELD_UNKNOWN_TEXT_DESC"
+            />
+            <field
+                name="contact_url"
+                type="text"
+                default=""
+                label="COM_DCAICHAT_FIELD_CONTACT_URL"
+                description="COM_DCAICHAT_FIELD_CONTACT_URL_DESC"
+            />
+            <field
+                name="contact_label"
+                type="text"
+                default=""
+                label="COM_DCAICHAT_FIELD_CONTACT_LABEL"
+                description="COM_DCAICHAT_FIELD_CONTACT_LABEL_DESC"
+            />
+        </fieldset>
+
+        <fieldset name="chat" label="COM_DCAICHAT_SETTINGS_TAB_CHAT">
+            <field
+                name="chat_provider"
+                type="list"
+                default="openai"
+                label="COM_DCAICHAT_FIELD_CHAT_PROVIDER"
+                description="COM_DCAICHAT_FIELD_CHAT_PROVIDER_DESC"
+            >
+                <option value="openai">OpenAI (ChatGPT)</option>
+                <option value="gemini">Google Gemini</option>
+                <option value="anthropic">Anthropic (Claude)</option>
+                <option value="deepseek">DeepSeek</option>
+                <option value="groq">Groq</option>
+                <option value="openrouter">OpenRouter</option>
+                <option value="custom">COM_DCAICHAT_PROVIDER_CUSTOM</option>
+            </field>
+            <field
+                name="chat_api_key"
+                type="password"
+                default=""
+                label="COM_DCAICHAT_FIELD_CHAT_API_KEY"
+                description="COM_DCAICHAT_FIELD_CHAT_API_KEY_DESC"
+                autocomplete="off"
+            />
+            <field
+                name="chat_endpoint"
+                type="url"
+                default="https://api.openai.com/v1/chat/completions"
+                label="COM_DCAICHAT_FIELD_CHAT_ENDPOINT"
+                description="COM_DCAICHAT_FIELD_CHAT_ENDPOINT_DESC"
+            />
+            <field
+                name="chat_model"
+                type="text"
+                default="gpt-4o-mini"
+                label="COM_DCAICHAT_FIELD_CHAT_MODEL"
+                description="COM_DCAICHAT_FIELD_CHAT_MODEL_DESC"
+            />
+        </fieldset>
+
+        <fieldset name="embeddings" label="COM_DCAICHAT_SETTINGS_TAB_EMBEDDINGS">
+            <field
+                name="embedding_same"
+                type="radio"
+                default="1"
+                label="COM_DCAICHAT_FIELD_EMBEDDING_SAME"
+                description="COM_DCAICHAT_FIELD_EMBEDDING_SAME_DESC"
+                layout="joomla.form.field.radio.switcher"
+            >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field
+                name="embedding_provider"
+                type="list"
+                default="openai"
+                label="COM_DCAICHAT_FIELD_EMBEDDING_PROVIDER"
+                description="COM_DCAICHAT_FIELD_EMBEDDING_PROVIDER_DESC"
+            >
+                <option value="openai">OpenAI</option>
+                <option value="gemini">Google Gemini</option>
+                <option value="custom">COM_DCAICHAT_PROVIDER_CUSTOM</option>
+            </field>
+            <field
+                name="embedding_api_key"
+                type="password"
+                default=""
+                label="COM_DCAICHAT_FIELD_EMBEDDING_API_KEY"
+                description="COM_DCAICHAT_FIELD_EMBEDDING_API_KEY_DESC"
+                autocomplete="off"
+            />
+            <field
+                name="embedding_endpoint"
+                type="url"
+                default="https://api.openai.com/v1/embeddings"
+                label="COM_DCAICHAT_FIELD_EMBEDDING_ENDPOINT"
+                description="COM_DCAICHAT_FIELD_EMBEDDING_ENDPOINT_DESC"
+            />
+            <field
+                name="embedding_model"
+                type="text"
+                default="text-embedding-3-small"
+                label="COM_DCAICHAT_FIELD_EMBEDDING_MODEL"
+                description="COM_DCAICHAT_FIELD_EMBEDDING_MODEL_DESC"
+            />
+            <field
+                name="embedding_prefix"
+                type="text"
+                default=""
+                label="COM_DCAICHAT_FIELD_EMBEDDING_PREFIX"
+                description="COM_DCAICHAT_FIELD_EMBEDDING_PREFIX_DESC"
+            />
+        </fieldset>
+
+        <fieldset name="retrieval" label="COM_DCAICHAT_SETTINGS_TAB_RETRIEVAL">
+            <field
+                name="top"
+                type="number"
+                default="3"
+                min="1"
+                max="3"
+                step="1"
+                label="COM_DCAICHAT_FIELD_TOP"
+                description="COM_DCAICHAT_FIELD_TOP_DESC"
+            />
+            <field
+                name="min_score"
+                type="number"
+                default="35"
+                min="0"
+                max="100"
+                step="1"
+                label="COM_DCAICHAT_FIELD_MIN_SCORE"
+                description="COM_DCAICHAT_FIELD_MIN_SCORE_DESC"
+            />
+            <field
+                name="max_chars"
+                type="number"
+                default="1500"
+                min="200"
+                max="8000"
+                step="1"
+                label="COM_DCAICHAT_FIELD_MAX_CHARS"
+                description="COM_DCAICHAT_FIELD_MAX_CHARS_DESC"
+            />
+            <field
+                name="answer_chars"
+                type="number"
+                default="700"
+                min="120"
+                max="2000"
+                step="1"
+                label="COM_DCAICHAT_FIELD_ANSWER_CHARS"
+                description="COM_DCAICHAT_FIELD_ANSWER_CHARS_DESC"
+            />
+            <field
+                name="vector_max_chars"
+                type="number"
+                default="6000"
+                min="1000"
+                max="20000"
+                step="1"
+                label="COM_DCAICHAT_FIELD_VECTOR_MAX_CHARS"
+                description="COM_DCAICHAT_FIELD_VECTOR_MAX_CHARS_DESC"
+            />
+            <field
+                name="timeout"
+                type="number"
+                default="45"
+                min="10"
+                max="120"
+                step="1"
+                label="COM_DCAICHAT_FIELD_TIMEOUT"
+                description="COM_DCAICHAT_FIELD_TIMEOUT_DESC"
+            />
+            <field
+                name="cache_ttl"
+                type="number"
+                default="600"
+                min="0"
+                max="86400"
+                step="1"
+                label="COM_DCAICHAT_FIELD_CACHE_TTL"
+                description="COM_DCAICHAT_FIELD_CACHE_TTL_DESC"
+            />
+            <field
+                name="rate_limit"
+                type="number"
+                default="5"
+                min="0"
+                max="60"
+                step="1"
+                label="COM_DCAICHAT_FIELD_RATE_LIMIT"
+                description="COM_DCAICHAT_FIELD_RATE_LIMIT_DESC"
+            />
+        </fieldset>
+    </fields>
+</config>

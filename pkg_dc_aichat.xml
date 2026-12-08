@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" version="6.0" method="upgrade">
+    <name>pkg_dc_aichat</name>
+    <packagename>dc_aichat</packagename>
+    <version>1.5.9</version>
+    <creationDate>2026-12</creationDate>
+    <author>Paweł Nosko</author>
+    <authorEmail>info@designcart.pl</authorEmail>
+    <authorUrl>https://www.designcart.pl/</authorUrl>
+    <copyright>(C) 2026 Design Cart</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <description>PKG_DC_AICHAT_XML_DESCRIPTION</description>
+
+    <files folder="packages">
+        <file type="library" id="lib_dcaichat">lib_dcaichat.zip</file>
+        <file type="component" id="com_dcaichat">com_dcaichat.zip</file>
+        <file type="module" id="mod_dcaichat" client="site">mod_dcaichat.zip</file>
+        <file type="plugin" id="dcaichat" group="system">plg_system_dcaichat.zip</file>
+    </files>
+
+    <languages folder="language">
+        <language tag="pl-PL" client="administrator">pl-PL/pkg_dc_aichat.ini</language>
+        <language tag="pl-PL" client="administrator">pl-PL/pkg_dc_aichat.sys.ini</language>
+        <language tag="en-GB" client="administrator">en-GB/pkg_dc_aichat.ini</language>
+        <language tag="en-GB" client="administrator">en-GB/pkg_dc_aichat.sys.ini</language>
+    </languages>
+    <updateservers>
+        <server type="extension" name="UPDATE_SERVER">https://www.designcart.pl/download/updates/update_pkg_dc_aichat.xml</server>
+    </updateservers>
+</extension>

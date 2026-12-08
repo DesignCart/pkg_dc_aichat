@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_dcaichat</name>
+    <author>Paweł Nosko</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 Design Cart / Paweł Nosko</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>info@designcart.pl</authorEmail>
+    <authorUrl>https://www.designcart.pl</authorUrl>
+    <version>1.5.9</version>
+    <description>MOD_DCAICHAT_XML_DESCRIPTION</description>
+
+    <namespace path="src">DesignCart\Module\Dcaichat</namespace>
+
+    <files>
+        <folder module="mod_dcaichat">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/mod_dcaichat.ini</language>
+        <language tag="en-GB">en-GB/mod_dcaichat.sys.ini</language>
+        <language tag="pl-PL">pl-PL/mod_dcaichat.ini</language>
+        <language tag="pl-PL">pl-PL/mod_dcaichat.sys.ini</language>
+    </languages>
+
+    <config>
+        <fields name="params">
+            <fieldset name="general" label="MOD_DCAICHAT_TAB_GENERAL">
+                <field name="title" type="text" default="" label="MOD_DCAICHAT_FIELD_TITLE" description="MOD_DCAICHAT_FIELD_TITLE_DESC" />
+                <field name="subtitle" type="text" default="" label="MOD_DCAICHAT_FIELD_SUBTITLE" description="MOD_DCAICHAT_FIELD_SUBTITLE_DESC" />
+                <field name="welcome" type="textarea" rows="3" default="" label="MOD_DCAICHAT_FIELD_WELCOME" description="MOD_DCAICHAT_FIELD_WELCOME_DESC" />
+                <field name="placeholder" type="text" default="" label="MOD_DCAICHAT_FIELD_PLACEHOLDER" description="MOD_DCAICHAT_FIELD_PLACEHOLDER_DESC" />
+                <field name="suggestions" type="textarea" rows="4" default="" label="MOD_DCAICHAT_FIELD_SUGGESTIONS" description="MOD_DCAICHAT_FIELD_SUGGESTIONS_DESC" />
+                <field
+                    name="show_sources"
+                    type="radio"
+                    default="1"
+                    label="MOD_DCAICHAT_FIELD_SHOW_SOURCES"
+                    description="MOD_DCAICHAT_FIELD_SHOW_SOURCES_DESC"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+            </fieldset>
+
+            <fieldset name="appearance" label="MOD_DCAICHAT_TAB_APPEARANCE">
+                <field name="chat_bg" type="color" default="#ffffff" label="MOD_DCAICHAT_FIELD_CHAT_BG" description="MOD_DCAICHAT_FIELD_CHAT_BG_DESC" />
+                <field name="chat_text" type="color" default="#1f2937" label="MOD_DCAICHAT_FIELD_CHAT_TEXT" description="MOD_DCAICHAT_FIELD_CHAT_TEXT_DESC" />
+                <field name="question_bg" type="color" default="#1f2937" label="MOD_DCAICHAT_FIELD_QUESTION_BG" description="MOD_DCAICHAT_FIELD_QUESTION_BG_DESC" />
+                <field name="question_text" type="color" default="#ffffff" label="MOD_DCAICHAT_FIELD_QUESTION_TEXT" description="MOD_DCAICHAT_FIELD_QUESTION_TEXT_DESC" />
+                <field name="answer_bg" type="color" default="#f1f5f9" label="MOD_DCAICHAT_FIELD_ANSWER_BG" description="MOD_DCAICHAT_FIELD_ANSWER_BG_DESC" />
+                <field name="answer_text" type="color" default="#1f2937" label="MOD_DCAICHAT_FIELD_ANSWER_TEXT" description="MOD_DCAICHAT_FIELD_ANSWER_TEXT_DESC" />
+                <field name="accent" type="color" default="#1fa28c" label="MOD_DCAICHAT_FIELD_ACCENT" description="MOD_DCAICHAT_FIELD_ACCENT_DESC" />
+                <field name="radius" type="number" default="14" min="0" max="40" step="1" label="MOD_DCAICHAT_FIELD_RADIUS" description="MOD_DCAICHAT_FIELD_RADIUS_DESC" />
+                <field
+                    name="start_auto_contrast"
+                    type="radio"
+                    default="1"
+                    label="MOD_DCAICHAT_FIELD_START_AUTO_CONTRAST"
+                    description="MOD_DCAICHAT_FIELD_START_AUTO_CONTRAST_DESC"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+                <field name="start_title_color" type="color" default="#1f2937" label="MOD_DCAICHAT_FIELD_START_TITLE_COLOR" description="MOD_DCAICHAT_FIELD_START_TITLE_COLOR_DESC" />
+                <field name="start_text_color" type="color" default="#6b7280" label="MOD_DCAICHAT_FIELD_START_TEXT_COLOR" description="MOD_DCAICHAT_FIELD_START_TEXT_COLOR_DESC" />
+            </fieldset>
+        </fields>
+    </config>
+    <updateservers>
+        <server type="extension" name="UPDATE_SERVER">https://www.designcart.pl/download/updates/update_mod_dcaichat.xml</server>
+    </updateservers>
+</extension>
